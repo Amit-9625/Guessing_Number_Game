@@ -7,8 +7,13 @@ while True:
     if(n==Correct_Ans):
         print("Guessed it right.")
         break
+    if(n>Correct_Ans):
+        print("Too high")
+    else:
+        print("Too low")
 
 print("Number of attempts:",count)
+
 
 
 
